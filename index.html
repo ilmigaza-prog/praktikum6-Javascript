@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktikum JavaScript</title>
+</head>
+<body>
+    <h2>Praktikum Basic JavaScript</h2>
+    <p>Lihat hasil melalui Console (F12).</p>
+
+    <script>
+        //
+const nama = "Gaza";
+const tugas = 80;
+const uts = 75;
+const uas = 90;
+
+const nilaiAkhir =
+    tugas * 0.30 +
+    uts * 0.30 +
+    uas * 0.40;
+
+let grade;
+
+if (nilaiAkhir >= 85) {
+    grade = "A";
+} else if (nilaiAkhir >= 70) {
+    grade = "B";
+} else if (nilaiAkhir >= 60) {
+    grade = "C";
+} else {
+    grade = "D";
+}
+
+console.log("Nama:", nama);
+console.log("Nilai Akhir:", nilaiAkhir);
+console.log("Grade:", grade);
+
+    </script>
+</body>
+</html>
